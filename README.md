@@ -26,6 +26,6 @@ Development Environment: Visual Studio
 
 How to run the program
 1) Download or clone the project from GitHub.
-2) Open the main.cpp file in a C++ development environment.
+2) Open the CoffeeShopOrderingPrototype.cpp file in a C++ development environment.
 3) Compile and run the program.
 4) Follow the instructions displayed in the console.
